@@ -8,6 +8,7 @@ pre-commit:
 pre-push:
   jobs:
     - run: bun run typecheck
+    - run: bunx mygo vet .
     - run: bun run lint
     - run: bun run test
     - run: bun run build

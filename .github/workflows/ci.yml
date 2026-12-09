@@ -58,6 +58,9 @@ jobs:
           bun run generate
           git diff --exit-code app/mygo.ts
 
+      - name: Vet
+        run: bunx mygo vet .
+
       - name: Test
         run: bun run test
 
