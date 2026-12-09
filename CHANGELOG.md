@@ -17,6 +17,7 @@ All notable changes are documented here. The format follows [Conventional Commit
 
 ### Changed
 
+- Upgrade MyGo from `v0.10.0` to `v1.0.0-beta.8` and apply the 1.0 migration guide. The host keeps `mygo.Bind`, `mygo.NewWindow`, and `mygo.App.WhenReady`; the starter has no native `ui` code, so `mygo migrate-ui` reports nothing to migrate and `mygo vet` passes.
 - Upgrade MyGo from `v0.8.3` to `v0.10.0`; regenerated bindings use `bind` and support `.with({ signal })`.
 - `mygo.config.ts` reads the app version from `package.json`.
 - Documentation covers phone targets, cancellation, and releasing.

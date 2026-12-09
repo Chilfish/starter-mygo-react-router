@@ -38,6 +38,7 @@ Starter for MyGo desktop apps: a Go host in `main.go` and `internal/`, a React R
 
 ```bash
 go build ./... && go vet ./...
+bunx mygo vet .         # MyGo's 1.0 model checks
 bun run typecheck       # react-router typegen && tsc
 bun run lint
 bun run test
@@ -45,7 +46,7 @@ bun run test:coverage   # app/lib ≥ 55%
 bun run build           # mygo build, installers in release/
 ```
 
-lefthook runs ESLint on commit and typecheck, lint, test, and build on push. CI also runs `go test ./...`, checks that `app/mygo.ts` is regenerated, and builds the frontend.
+lefthook runs ESLint on commit and typecheck, `mygo vet`, lint, test, and build on push. CI also runs `go test ./...`, checks that `app/mygo.ts` is regenerated, and builds the frontend.
 
 ## Maintain this file
 

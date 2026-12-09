@@ -57,7 +57,7 @@ body:
     attributes:
       label: Versions
       description: The app version, MyGo version, Go version, and Bun version. `bun run doctor` prints most of them.
-      placeholder: 0.1.0, MyGo 0.10.0, Go 1.27.3, Bun 1.4.5
+      placeholder: 0.1.0, MyGo 1.0.0-beta.8, Go 1.27.3, Bun 1.4.5
     validations:
       required: true
   - type: textarea

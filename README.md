@@ -2,10 +2,10 @@
 
 [![CI](https://github.com/Chilfish/starter-mygo-react-router/actions/workflows/ci.yml/badge.svg)](https://github.com/Chilfish/starter-mygo-react-router/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![MyGo 0.10](https://img.shields.io/badge/MyGo-0.10-blue)](https://mygo.egoist.dev/)
+[![MyGo 1.0](https://img.shields.io/badge/MyGo-1.0-blue)](https://mygo.run/)
 [![Listed on Awesome MyGo](https://awesomemygo.dev/badge.svg)](https://awesomemygo.dev/templates)
 
-A desktop app starter built with [MyGo](https://mygo.egoist.dev/) 0.10, React Router v8 (SPA), [coss UI](https://coss.com/ui/), Tailwind CSS v4, and Bun. The same Go and React code also runs on iPhone, iPad and Android.
+A desktop app starter built with [MyGo](https://mygo.run/) 1.0, React Router v8 (SPA), [coss UI](https://coss.com/ui/), Tailwind CSS v4, and Bun. The same Go and React code also runs on iPhone, iPad and Android.
 
 The frontend lives in `app/`; Go services live in `internal/` and are bound from `main.go`. `mygo generate` writes the typed TypeScript client to `app/mygo.ts`.
 
@@ -101,7 +101,7 @@ git tag v0.1.0
 git push origin v0.1.0
 ```
 
-Those builds are unsigned. Add signing identities and `updates` to `mygo.config.ts` to notarize macOS apps, sign Windows apps and publish auto-updates; see [distribution](https://mygo.egoist.dev/docs/distribution.md) and [auto-updates](https://mygo.egoist.dev/docs/updates.md).
+Those builds are unsigned. Add signing identities and `updates` to `mygo.config.ts` to notarize macOS apps, sign Windows apps and publish auto-updates; see [distribution](https://mygo.run/docs/distribution) and [auto-updates](https://mygo.run/docs/updates).
 
 ## Project structure
 

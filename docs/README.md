@@ -70,6 +70,7 @@ Every commit and pull request passes these gates (enforced by lefthook and CI):
 
 ```bash
 go build ./... && go vet ./...
+bunx mygo vet .         # MyGo's 1.0 model checks
 bun run typecheck
 bun run lint
 bun run test
