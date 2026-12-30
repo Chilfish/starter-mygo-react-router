@@ -6,12 +6,12 @@
 
 | Layer           | Choice                                                     | Version                          |
 | --------------- | ---------------------------------------------------------- | -------------------------------- |
-| Host            | [MyGo](https://mygo.run/) (Go process plus system WebView) | Go module `v1.0.0-beta.8`        |
-| Tooling         | `mygo-cli`, `mygo-runtime`                                 | `1.0.0-beta.8`                   |
+| Host            | [MyGo](https://mygo.run/) (Go process plus system WebView) | Go module `v1.0.0-beta.19`       |
+| Tooling         | `mygo-cli`, `mygo-runtime`                                 | `1.0.0-beta.19`                  |
 | Go              | Go toolchain                                               | `1.27.3`                         |
 | UI framework    | React + React Router (framework mode, SPA: `ssr: false`)   | React `19.3`, React Router `8.5` |
 | Styling         | Tailwind CSS v4 plus CSS variable tokens                   | `4.3`                            |
-| Components      | coss on Base UI (`app/components/ui/`)                     | Base UI `1.9`                    |
+| Components      | coss on Base UI (`app/components/ui/`)                     | Base UI `1.10`                   |
 | Client state    | Zustand with localStorage persistence                      | `5.1`                            |
 | Build           | Vite; packaging through `mygo build`                       | Vite `8.4`                       |
 | Language        | TypeScript                                                 | `6.0`                            |

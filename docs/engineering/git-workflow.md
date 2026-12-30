@@ -87,6 +87,8 @@ CI (`.github/workflows/ci.yml`) runs:
 
 The release workflow (`.github/workflows/release.yml`) runs on a `v*` tag. It fails when the tag does not equal `v` plus the `package.json` version, then builds macOS, Windows x64, Windows arm64, Linux x64, and Linux arm64 installers as artifacts. Phone builds (`build:ios`, `build:android`) are not part of it; they need a macOS runner and signing profiles.
 
+The Dependabot auto-merge workflow (`.github/workflows/dependabot-auto-merge.yml`) merges an open Dependabot pull request with squash after the CI workflow succeeds for its head commit.
+
 Do not use `--no-verify` to bypass hooks. Fix the root cause.
 
 ### Verification honesty

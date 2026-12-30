@@ -27,6 +27,6 @@ MyGo is a separate project. Report vulnerabilities in the framework, its native 
 
 ## Hardening notes
 
-- Keep MyGo and the npm dependencies current. Dependabot opens weekly updates.
+- Keep MyGo and the npm dependencies current. Dependabot opens weekly updates and the auto-merge workflow merges them after CI passes.
 - Sign installers and configure auto-updates before distributing an app broadly. See [distribution](https://mygo.egoist.dev/docs/distribution.md) and [auto-updates](https://mygo.egoist.dev/docs/updates.md).
 - List only origins the app controls in `PageOptions.TrustedOrigins`: a trusted page may call bound Go methods. Pages of the app's own frontend and development builds on localhost are trusted by default.
